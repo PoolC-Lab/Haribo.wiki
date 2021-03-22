@@ -1,16 +1,6 @@
 # [Home](https://github.com/PoolC/poolc-renewal-back/wiki)
-### Product Backlog
-
- [🕸 Link]() 
-
----------------------------------------
 
 ### Progress
-
-<details>
-    <summary>🧑🏻‍💻 회의록</summary>
-
-</details>
 
 <details>
     <summary>🌳 기획 및 설계 </summary>
@@ -25,18 +15,11 @@
 ### In-Depth
 [🕹 기술 스택]()
 
-[🔓 기술 공유]()
-
-[🔥 트러블 슈팅]()
-
 ---------------------------------------
 
 ### Ground Rule
- [📐 Common]()
 
  [🐱 Github](https://github.com/PoolC/poolc-renewal-back/wiki/GitHub-Rules)
 
----------------------------------------
 
-### ETC
 
